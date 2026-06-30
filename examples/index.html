@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accordion</title>
+    <link rel="stylesheet" href="../assets/css/accordion.min.css" />
+</head>
+<body>
+
+<div id="myAccordion" class="accordion-container">
+    <div class="ac">
+        <h2 class="ac-header">
+            <button type="button" class="ac-trigger">Lorem ipsum dolor sit amet.</button>
+        </h2>
+        <div class="ac-panel">
+            <p class="ac-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+    </div>
+
+    <div class="ac">
+        <h2 class="ac-header">
+            <button type="button" class="ac-trigger">Lorem ipsum dolor sit amet.</button>
+        </h2>
+        <div class="ac-panel">
+            <p class="ac-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+    </div>
+
+    <div class="ac">
+        <h2 class="ac-header">
+            <button type="button" class="ac-trigger">Lorem ipsum dolor sit amet.</button>
+        </h2>
+        <div class="ac-panel">
+            <p class="ac-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+    </div>
+</div>
+
+
+<script src="../assets/js/accordion.min.js"></script>
+<script src="../assets/js/qcubed.accordion.js"></script>
+
+<script>
+    window.qcubedAccordion.init("myAccordion", {
+        duration: 300,
+        collapse: true,
+        showMultiple: false,
+        openOnInit: [0]
+    });
+</script>
+</body>
+</html>

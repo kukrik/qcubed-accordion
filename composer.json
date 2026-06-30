@@ -1,0 +1,13 @@
+{
+    "name": "kukrik/qcubed-accordion",
+    "description": "QCubed-4 plugin for Accordion component",
+    "type": "qcubed-library",
+    "keywords": ["qcubed", "accordion"],
+    "license": "MIT",
+    "require": {
+        "php": ">=8.3"
+    },
+    "autoload": {
+      "psr-4": {"QCubed\\Plugin\\": "src/"}
+    }
+}
