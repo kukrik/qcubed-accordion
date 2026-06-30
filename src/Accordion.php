@@ -2,8 +2,6 @@
 
     namespace QCubed\Plugin;
 
-    require_once __DIR__ . '/AccordionGen.php';
-
     use QCubed\Project\Control\FormBase;
     use QCubed\Project\Control\ControlBase;
     use QCubed\Exception\Caller;
